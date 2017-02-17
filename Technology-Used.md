@@ -1,0 +1,1 @@
+As a secondary goal for this project, I also intend to learn Python while making it.  Github to maintain the project and manage versions.
